@@ -4,6 +4,6 @@ Customer churn is one of the main contributors of revenue loss in subscription a
 
 Despite this, many teams still rely on dashboards that simply explain past churn rather than identifying who is likely to leave next and how to prioritize action.
 
-This project builds a predictive churn and revenue-risk monitoring system. By using Python for feature engineering and model training, it transforms user activity and transaction data into churn probabilities and estimated revenue at risk per user. These predictions are cleanly feed into a Power BI dashboard designed to provide heightened clarity for supporting Product Managers, Growth Marketing, and Finance teams in prioritizing high-impact retention strategies.
+This project builds a predictive churn and revenue-risk monitoring system. By using Python for feature engineering and model training, it transforms generated user activity and transaction data into churn probabilities and estimated revenue at risk per user. These predictions are cleanly feed into a Power BI dashboard designed to provide heightened clarity for supporting Product Managers, Growth Marketing, and Finance teams in prioritizing high-impact retention strategies.
 
 Beyond predicting churn, the system includes a retention ROI framework to help prioritize interventions based on expected financial impact. The goal is not just better reporting, but actionable insights for triaged revenue protection.
