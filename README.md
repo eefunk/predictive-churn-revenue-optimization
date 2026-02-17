@@ -1,5 +1,4 @@
 # predictive-churn-revenue-optimization
-Data-driven revenue optimization system that flags high-risk customers early and guides targeted interventions to protect and grow recurring revenue.
 
 Customer churn is one of the most direct drivers of revenue loss in subscription and e-commerce businesses; thus, it is one of the most powerful levers for sustainable growth. Research by Frederick Reichheld of Bain & Company found that increasing customer retention by just 5% can increase profits by 25% to 95%. Harvard Business Review has also reported that, on average, 65% of a company’s revenue comes from existing customers.
 
